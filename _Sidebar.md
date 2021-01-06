@@ -1,3 +1,3 @@
 [Home](Home)
-# Indicators
+**Indicators**
 * [implementation table](indicator_implementation_table)
