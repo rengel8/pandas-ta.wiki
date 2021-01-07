@@ -1,6 +1,6 @@
-Implementation status comparison between TA-lib, tulip and Pandas TA. This table was generated from a spreadsheet converted to [Markdown](https://www.tablesgenerator.com/markdown_tables), using some [icons](https://gist.github.com/rxaviers/7360908).
+Implementation status comparison between _**TA-lib**_, _**tulip**_, _**bfx-hf-ind.**_ and _**Pandas TA**_. This table was generated from a spreadsheet converted to [Markdown](https://www.tablesgenerator.com/markdown_tables), using some [icons](https://gist.github.com/rxaviers/7360908).
 
-This table is not intended to emphasize deviations of quantity between the mentioned frameworks. It's more about knowing conventions and comparing algorithms with implementation-quality in mind.
+This table is not intended to emphasize deviations of quantity between the mentioned frameworks. It's more about knowing conventions and comparing algorithms with implementation-quality in mind. As of Jan. 2021 there are 169 entries in the table below.
 
 
 | Abbreviation | Indicator Name | TA-lib | tulip | bfx-hf-indicators | Pandas TA |
@@ -176,6 +176,6 @@ This table is not intended to emphasize deviations of quantity between the menti
 | zscore | Z Score | :x: | :x: | :x: | :heavy_check_mark: |
 
 **Sources:**
-* https://www.ta-lib.org/function.html
-* https://tulipindicators.org/list
-* https://github.com/bitfinexcom/bfx-hf-indicators
+* https://www.ta-lib.org/function.html, 138 entries (incl. 61 candle pattern)
+* https://tulipindicators.org/list, 104 indicators (vector functions were not included)
+* https://github.com/bitfinexcom/bfx-hf-indicators, 45 indicators
