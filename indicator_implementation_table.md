@@ -1,6 +1,7 @@
-Implemetation status comparison between TA-lib, tulip and Pandas TA. This table was generated from a spreadsheet converted to Markdown, using some icons.
+Implementation status comparison between TA-lib, tulip and Pandas TA. This table was generated from a spreadsheet converted to [Markdown](https://www.tablesgenerator.com/markdown_tables), using some [icons](https://gist.github.com/rxaviers/7360908).
 
 This table is not intended to emphasize deviations of quantity between the mentioned frameworks. It's more about knowing conventions and comparing algorithms with implementation-quality in mind.
+
 
 | Abbreviation | Indicator Name | TA-lib | tulip | Pandas TA |
 |:-:|:-:|:-:|:-:|:-:|
