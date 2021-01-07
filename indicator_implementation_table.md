@@ -178,3 +178,4 @@ This table is not intended to emphasize deviations of quantity between the menti
 **Sources:**
 * https://www.ta-lib.org/function.html
 * https://tulipindicators.org/list
+* https://github.com/bitfinexcom/bfx-hf-indicators
