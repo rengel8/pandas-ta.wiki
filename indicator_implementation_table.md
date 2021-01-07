@@ -129,7 +129,7 @@ This table is not intended to emphasize deviations of quantity between the menti
 | sinwma | Sine Weighted Moving Average | :x: | :x: | :heavy_check_mark: |
 | skew | Skew over Period | :x: | :x: | :heavy_check_mark: |
 | slope | Slope | :x: | :x: | :heavy_check_mark: |
-| sma | Simple Moving Average | :heavy_check_mark: | :heavy_check_mark: |  |
+| sma | Simple Moving Average | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | smi | SMI Ergodic  | :x: | :x: | :heavy_check_mark: |
 | squeeze | Squeeze | :x: | :x: | :heavy_check_mark: |
 | ssf | Ehler's Super Smoother Filter  | :x: | :x: | :heavy_check_mark: |
@@ -148,7 +148,7 @@ This table is not intended to emphasize deviations of quantity between the menti
 | trend_return | Trend Return  | :x: | :x: | :heavy_check_mark: |
 | trima | Triangular Moving Average | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | trix | Trix | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| tsf | Time Series Forecast | :heavy_check_mark: | :heavy_check_mark: |  |
+| tsf | Time Series Forecast | :heavy_check_mark: | :heavy_check_mark: | cfo ? |
 | tsi | True strength index  | :x: | :x: | :heavy_check_mark: |
 | ttm_trend | TTM Trend  | :x: | :x: | :heavy_check_mark: |
 | typprice | Typical Price | :heavy_check_mark: | :heavy_check_mark: | hlc3 |
